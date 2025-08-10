@@ -1,0 +1,36 @@
+ body{
+    display: grid;
+    grid-template-columns: 2fr 8fr 2fr;
+    grid-template-rows: 19fr 19fr 19fr ;
+    grid-template-areas: 
+        "header header header "
+        "aside main deeparasi "
+        "footer footer footer"; 
+ }
+ header{
+    grid-area: header;
+    /* height: max-content; */
+
+    
+}
+ main{
+    grid-area: main;
+ }
+ aside{
+    grid-area: aside;
+    background-color: aqua;
+ }
+    footer{
+        grid-area: footer;
+    }
+    div{
+        grid-area: deeparasi;
+        background-color: rgb(99, 99, 147);
+    }
+ body >*{
+    border: 3px solid rgb(216, 43, 155);
+ }
+ #contant{
+    grid-area: contant;
+    
+ }
